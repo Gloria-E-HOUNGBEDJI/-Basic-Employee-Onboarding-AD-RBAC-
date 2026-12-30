@@ -1,0 +1,15 @@
+Incident NMG-0047: Jane Cooper Access Issue
+Affected user:Jane Cooper (jcooper@NMG.com)
+Issue reported : Jane was unable to access HR shared resources. Her desktop policies and mapped drives were different from what she expected.
+Investigation
+1. Jane's account was in the Operations OU.
+2. She is an HR Payroll Specialist, so her account should be in the HR OU.
+3. She was a member of Operations-users instead of HR-users.
+Root cause
+Jane was placed in the wrong OU and security group. The wrong OU meant the correct policies weren't applied, and the wrong group meant she didn't have HR access.
+Fix applied
+I moved Jane Cooper to the HR OU, removed her from Operations-users and added her to HR-users.
+Verification
+I confirmed the fix by reviewing her OU and security group membership.
+Date resolved:** 12/28/2026
+Resolved by:** Gloria E. HOUNGBEDJI
