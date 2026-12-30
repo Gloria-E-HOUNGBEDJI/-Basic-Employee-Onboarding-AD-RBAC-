@@ -32,4 +32,4 @@ I created a new Active Directory domain, NMG.com on Windows Server 2019 Virtual 
 * Restored the corrrect placement and group membership for the affected user
 * Resolved incident NMG-0047 by correcting a user's OU and group membership
 * Documented the build and the incident resolution in GitHub
-* 
+  
