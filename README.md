@@ -3,7 +3,7 @@
 Northstar Medical Group is a fictional healthcare company with 200+ employees, used for this lab scenario. Its previous managed service provider (MSP) left identity management disorganized and lacking a clear structure. Manual processes made user setup inconsistent and access difficult to track.This created HIPAA compliance risk, because the company could not easily show who had access to what.
 
 ## Solution Overview
-I created a new Active Directory domain, NMG.com on Windows Server 2019 Virtual Machine. I designed four Organizational Units (OUs) for Finance, HR, IT and Operations, with a matching security group for each department.Every new hire is assigned a role and gets exactly the access that role is defined to have.I createdusers into their departments to make access consistent and easier to audit. I also resolved an access incident (NMG-0047) caused by a user being in the wrong OU and security group.
+I created a new Active Directory domain, NMG.com on Windows Server 2019 Virtual Machine. I designed four Organizational Units (OUs) for Finance, HR, IT and Operations, with a matching security group for each department. Every new hire is assigned a role and gets exactly the access that role is defined to have. I created 15 users into their departments to make access consistent and easier to audit. I also resolved an access incident (NMG-0047) caused by a user being in the wrong OU. I moved the user into the correct OU and also change their security group. 
 
 ## Video Walkthrough
 [Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
