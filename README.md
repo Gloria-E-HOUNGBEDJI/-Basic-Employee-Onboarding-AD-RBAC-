@@ -25,12 +25,10 @@ I created a new Active Directory domain, NMG.com on Windows Server 2019 Virtual 
   
 ## Key Accomplishments
 * Built the NMG.com domain from scratch on Windows Server 2019
-* Configured a static IP address (192.168.1.10) for the domain controller
 * Designed four department OUs: Finance, HR, IT and Operations
 * Created 15 user accounts across the four departments
 * Organized 15 users into four department OUs with role-based security groups
 * Implemented role-based access control using department security groups
-* Diagnosed the root cause of incident NMG-0047: a wrong OU and security group
 * Restored the corrrect placement and group membership for the affected user
 * Resolved incident NMG-0047 by correcting a user's OU and group membership
 * Documented the build and the incident resolution in GitHub
