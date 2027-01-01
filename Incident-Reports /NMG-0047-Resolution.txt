@@ -11,5 +11,5 @@ Fix applied
 I moved Jane Cooper to the HR OU, removed her from Operations-users and added her to HR-users.
 Verification
 I confirmed the fix by reviewing her OU and security group membership.
-Date resolved:** 12/28/2026
-Resolved by:** Gloria E. HOUNGBEDJI
+Date resolved: 12/28/2026
+Resolved by: Gloria E. HOUNGBEDJI
