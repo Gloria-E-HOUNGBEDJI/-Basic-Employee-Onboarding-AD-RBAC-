@@ -5,17 +5,16 @@ Northstar Medical Group is a fictional healthcare company with 200+ employees, u
 ## Solution Overview
 I created a new Active Directory domain, NMG.com on Windows Server 2019 Virtual Machine. I designed four Organizational Units (OUs) for Finance, HR, IT and Operations, with a matching security group for each department. Every new hire is assigned a role and gets exactly the access that role is defined to have. I created 15 users into their departments to make access consistent and easier to audit. I also resolved an access incident (NMG-0047) caused by a user being in the wrong OU. I moved the user into the correct OU and also change their security group. 
 
-## Video Walkthrough
-[Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
+Video Walkthrough
+ Here is the project Video walkthrough: https://www.loom.com/share/9b7c2cbec9d7462cb3623c36deba8a37
 
 ## Tools Used
 * Windows Server
 * Active Directory Domain Services
 * VirtualBox
-* UTM
 * RBAC
 * GitHub
-* 
+ 
 ## Project Timeline
 * Day 1: Domain creation and domain controller promotion
 * Day 2: Organizational unit and security group design
